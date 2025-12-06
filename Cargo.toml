@@ -1,6 +1,6 @@
 [package]
 name = "arbitrary_with"
-version = "0.3.1"
+version = "0.3.2"
 edition = "2024"
 repository = "https://github.com/mitinarseny/arbitrary_with"
 description = "Adapters for `#[arbitrary(with = ...)]`"
@@ -9,10 +9,10 @@ rust-version = "1.85"
 license-file = "LICENSE.txt"
 
 [dependencies]
-arbitrary = "1"
+arbitrary = "1.4"
 array-util = "1"
 impl-tools = "0.11"
 rustversion = "1"
 
 [dev-dependencies]
-arbitrary = { version = "1", features = ["derive"] }
+arbitrary = { version = "1.4.2", features = ["derive"] }
