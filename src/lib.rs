@@ -2,13 +2,13 @@
 //! ## Example
 //! ```rust
 //! # use arbitrary_with::{Arbitrary, As, DisplayFromStr, Error, Unstructured};
+//! # fn main() -> Result<(), Error> {
 //! #[derive(Arbitrary)]
 //! struct A {
 //!     #[arbitrary(with = As::<Option<DisplayFromStr<i32>>>::arbitrary)]
 //!     n: Option<String>,
 //! };
 //!
-//! # fn main() -> Result<(), Error> {
 //! # let mut u = Unstructured::new(&[1, 2, 3]);
 //! let a: A = u.arbitrary()?;
 //! if let Some(n) = a.n {
